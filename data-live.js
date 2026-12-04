@@ -1,6 +1,34 @@
 window.LIVE_DATA = {
- "aktualizace": "2026-12-03T05:00:07.888Z",
+ "aktualizace": "2026-12-04T05:56:49.540Z",
  "zpravy": [
+  {
+   "bank": "ucb",
+   "title": "UniCredit získala ocenění Banka roku v Evropě od časopisu The Banker ze skupiny Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fTF9OTXVfNWY1TEJRWERaTV9hemhtMU1kU0FiOG1FQWM5NUFkWlh0SHJ2b3dMc3RqRExIaVNiem1fblNITTlBQkF5WmNtWDZ6OHdhMGJDZm1uMlNNU2c?oc=5",
+   "source": "FXstreet.cz",
+   "date": "2026-12-03T11:04:00.000Z"
+  },
+  {
+   "bank": "kb",
+   "title": "Komerční banka: Snížení výhledu ratingu od S&P",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM1JBb29tcjdia05VaWZ0Y2hEd0VZUVNxeXVIX1VUZnl4MGJTZWkxc3FCQXlOc25qNzhBRWtuN2U1UHd1XzQ4a2lhYWZJblE1VmJqZDVabno1YkpxZFZYanA4RUxHUzdyZExvYzhZME5tNHZ1cmViN21uZndibjZHQU53?oc=5",
+   "source": "Zprávy Kurzy.cz",
+   "date": "2026-12-03T08:56:07.000Z"
+  },
+  {
+   "bank": "cs",
+   "title": "GALERIE: Česká spořitelna zvyšuje úrokové sazby u hypoték| FOTO 10",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRG1kUC1zRDB1NjRfZnJtVDJ0QzJaWkNtRU9tdzRlRHlLZ2taX0IzVnF4X0tWZWtBLUcwSFR4OER1UUppemc0V2tJQkhKRnFwWEFNSm5KOXl4SllWbS0xLUNwbERNcm5CUTYxd3BLMzF0dGZEM1lKWmxSdzcxOWtwcVpJQTRrc0p0Yll1VEVBRDVvWDhZbi10cGVSbEJIWXJVZkY4UXI0ajdlLWc?oc=5",
+   "source": "E15.cz",
+   "date": "2026-12-03T04:37:19.000Z"
+  },
+  {
+   "bank": "kb",
+   "title": "Pražská burza mírně oslabila, PX táhly dolů VIG a ČEZ, Erste a KB rostly",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jWlpMQXg4d2NtV3ZiYmdyR3BYd2w1VXMyaTR3OGc1cVdlR3JCc2cwdlBCZUZ0T19ycVhPOXNZS1U4OE5iZG5RTVh4WDRDbU84Ylgw?oc=5",
+   "source": "České noviny",
+   "date": "2026-12-02T15:34:00.000Z"
+  },
   {
    "bank": "csob",
    "title": "Výhled ČSOB: Rok 2027 přinese růst inflace i HDP, ČNB sazby nezmění",
@@ -44,11 +72,11 @@ window.LIVE_DATA = {
    "date": "2026-12-01T15:27:00.000Z"
   },
   {
-   "bank": "rb",
-   "title": "Raiffeisenbank je lídrem digitálního bankovnictví pro firmy ve střední a východní Evropě. V CEE SME Banking Awards 2026 opět zvítězila",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMGxTbU4wYUs2UkFTaUhIci1BaE95V3ZLTHFzX3hnUjlZTW5Nd2lqTGgtQUJMQzUzZ0VleWRnNUNaTjJqZ3lybWtzZWcyUWNCVy1WOVhiMTdhZmYwWjduUmFGY2g0UUIwU1UxVVA4YkU3T0RJcDJpRTlSMW9qZ2xFekhIU1Nqd0h6S00wTEM3S3N0VGZScTdmRndhSjhUQW9jdHZLa0RCYWQwU2VmWlJUVkR3YzdQNmVsTm1hZkhsOGV4bkRkYzk3UHF3?oc=5",
-   "source": "Zprávy Kurzy.cz",
-   "date": "2026-12-01T12:10:17.000Z"
+   "bank": "cs",
+   "title": "Mobilní bankovnictví České spořitelny má výpadek. George funguje v osekaném režimu, potvrzuje banka",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdHlsWHZRUkpnMmo3MFY0ZEtrVUw2OUE3X0FyRkZMTGZyLVhIWmpEWjZzclhvX0tIa25JX0FEM1V6Yzh4anlYd2RhbXFtZF95REpFSmw2NVNJQ3VzVG5oaTBwSjJJSjVNVDFCcm5RSDlBLVJtekdwRF9FX1VoM19JUTIyQi01MjktdGNoNDB2YnRLVVlLMl9YV3hZWTY?oc=5",
+   "source": "Echo24",
+   "date": "2026-12-01T11:11:00.000Z"
   },
   {
    "bank": "cs",
@@ -58,18 +86,25 @@ window.LIVE_DATA = {
    "date": "2026-12-01T08:00:00.000Z"
   },
   {
-   "bank": "kb",
-   "title": "Komerční banka: Goldman Sachs obnovuje pokrývání s cílovou cenou 1170 Kč a doporučením „Buy“",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PSklPOXlHMXVrckJpbEM5ZzdyZXJqVUlUamVjQXBRODdCQm5FNDdMWnZxOFFuWlQxSlcwb0xQdGs1QnlwLW1lcTBKU1hINUdFeUhIc3NVV1F2ai1Wd1E?oc=5",
-   "source": "FXstreet.cz",
-   "date": "2026-11-30T10:53:00.000Z"
+   "bank": "fio",
+   "title": "Fio banka rozšířila upozornění k účtu. Přidává i nová bezpečnostní hlášení",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQmlXcGxPTkd0eTVHN0NJWjdFbUZfa0VpNnRkdk5ad3NkTDJJSU00Z2JVbkNuX3BLTTlfZ2Y1MjFHT2NzQVFDd3hROVhCZ09CaXhMZko0ZVl1aUxYcFZpYS1odUo4Y1VBcTNTRGZGbUs3R04yUFpFc0Y0NTJpTV9iQ3ZxUHFzMENYT3VtR3FIN3ZvU1dPby1vaUxyQWowZmsza2lSMVJoTG5YSTk5RjZBN04xTElETmNIcnZTRVNTZnAyNXluaWZkTUJzYnU?oc=5",
+   "source": "Seznam",
+   "date": "2026-11-30T08:00:00.000Z"
   },
   {
-   "bank": "moneta",
-   "title": "Moneta: Wood & Company zvyšuje cílovou cenu na 168,8 Kč při novém doporučení „Sell“",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xVnlXMVFUVW5yc19tcHlKWVVsSDZkSjJPYVdYdnVmakZFeGpDT3NKZXVRa3M2QWY3cDR6ZzJmNnJ0VE9nQVphc2pFRUN6Z0o4bW43NWp3YnVMejIyUHc?oc=5",
-   "source": "FXstreet.cz",
-   "date": "2026-11-30T10:51:00.000Z"
+   "bank": "ucb",
+   "title": "UniCredit má ovládnutí Commerzbank na dosah. Teď už řeší jen harmonogram",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYy1ybWRUX3lHVzVXMmpIXy1oNV84T3dXVHM4cTdLcFJ0c1Zwcnd5VzVfYU50VkpVS0pGWWJfb3ZlMHJBYW40YkNQN09JclFnV2pqMHRpSWY2SzRTMW5OMzdTbnFOUjVPVXRITDdoSDJwVnh1YTBuWmpZZll0YXRtS0ZBejlLQUJpZUJ3VGRlTVRxbzRnajR6akRKSkFjdnVYVVhXR2JkV0kwTGgzR3B6S29RbmZOSmlxY3FXcGw2aEdCRl9xcjlBcQ?oc=5",
+   "source": "Seznam Zprávy",
+   "date": "2026-11-27T15:45:00.000Z"
+  },
+  {
+   "bank": "ucb",
+   "title": "Klienty UniCredit opět čeká část víkendu bez bankovnictví",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU19HQnJ2QjY2OURKVjZxTzFUNUdEaFduekFqRUcwclZsWHJud3BURWFROHRPYXZ3dll5YVlfVkZ0R3VNQlVhblZ1OEdfMWNtQmpJLTJxcnJqMzRWNzYzcjBwOElqZ0g2ZVQyXzVQancxV1A5WVY5OWNVTzRnOE9sLVdnWWJ3aFhHR29aVDFOTi1uZkpocjhBLUhFcHBuVVhnUXc?oc=5",
+   "source": "Seznam",
+   "date": "2026-11-27T15:38:44.000Z"
   },
   {
    "bank": "cs",
@@ -86,13 +121,6 @@ window.LIVE_DATA = {
    "date": "2026-11-27T07:40:00.000Z"
   },
   {
-   "bank": "ucb",
-   "title": "Klienty UniCredit opět čeká část víkendu bez bankovnictví",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZkxPdnRGSFFCZVZOX01paXZMRFlIdE02ZjgwcDljQkItUTJTTkJfUzhVUWxSRnR0UDctTWJsaEp4WERjeHN6MXNtQ2x6VkhsQ00tZmNrbXEzb19tV3JRaTBRMjQwanFWdmdLTGJ3Z3VUWWx3TENEUEZWazFKM3pyVTlMazRpQUxGTmRjZUltRmd3N3N4MjkzR1UtaDM0TEE?oc=5",
-   "source": "Penize.cz",
-   "date": "2026-11-27T07:00:00.000Z"
-  },
-  {
    "bank": "kb",
    "title": "Komerční banka uzavřela s nizozemským PGGM transakci za 24,5 miliardy. O co jde a jaký to má význam?",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ3JkRnRnN1F2Z0VsVnVmazI1YWVYckpOMVhscnAybld3a0RlVGJhdG1PX05mRzhhV1daVS1DZUVPT0R2VGxtQTlSbWJ1R2w4Z2NabkNCQ2ZGTUhNM1ZvTWhmaUpvSkZyRl9yNWJobmhGNmlWT2xhdVNwQ0JfTEhybU8tYl9Xd3JKc1Ywel8tRVBpTWo5bEMwUlVCQTVTd3ZFeEdfUENxeDBCQTRadG85UWJEU1drdzZSYmZSVUNIdmd4elc0MTJpVUln?oc=5",
@@ -105,6 +133,13 @@ window.LIVE_DATA = {
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX0R3STRuZTA0eGl2M3dtZTIyRENoLVJFblZvZktkRlhiUHh2eGREa1loUG1XMG1oNTJFWjVjaFJEbFhiVmtwZ2ZBTUY0X3N5Wkt3aWtzVWN2ZUtyb2ZkOXZvTVlhVnhfVVNlcmI4S0FkN2RhdXJkb2dxWTh4RnV4TUJ5SC1nSnA1ZlQzWHI3WERpZTEySlUzWEV1RXB3TVB2VGMxWEV1OGNhNGFUU0FROHR3?oc=5",
    "source": "Finance.cz",
    "date": "2026-11-26T14:12:51.000Z"
+  },
+  {
+   "bank": "rb",
+   "title": "Raiffeisenbank je opět klientsky nejpřívětivější bankou. V kategorii zvítězila podeváté",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1URld5eXpMS19admhqQW1HMllGZVBNYnFwbGIwenctMlZ4bTJIWmotSHRmck9HSVQwZFJfeng4ZkhTcTlBT2hXY1k3cHBkZm9hSFFXYzFyOXBFMF9qZEE?oc=5",
+   "source": "FXstreet.cz",
+   "date": "2026-11-26T11:14:00.000Z"
   },
   {
    "bank": "cs",
@@ -121,11 +156,18 @@ window.LIVE_DATA = {
    "date": "2026-11-25T11:00:00.000Z"
   },
   {
+   "bank": "ucb",
+   "title": "UniCredit může ovládnout Commerzbank bez nové nabídky",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdTNaTzFlVnFoNHFIZ0Q2azE4YmdUdnJSYVV5Z19hZDNmQUxPU1BmbDZpeXVrWURmSmJLeFNnbWNhMUVKVk9nV1F6UDBEUHZWU2xKT3l3ay1PNm8weWhqQU1oTExWTFo0VEd6cnFYNUxWcHZSWGlDc3dUWm5wV1E0SXhvRGM?oc=5",
+   "source": "ProfitOnline.cz",
+   "date": "2026-11-25T09:00:20.000Z"
+  },
+  {
    "bank": "rb",
    "title": "EET 2.0 bez zbytečných komplikací. Raiffeisenbank přináší podnikatelům komplexní řešení",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRVE0MGFKdW5kSDZsMGU3V1A1b2lSSFNWZ0V0cDNiZ1d4UHctQUtIVGpEWVNFTkRrSkdOd09pS0RyVEhJQ2xlY2FucUxQZTVaRDVUYWMxRDNnMWYyOWg0Mkx6ZDQ1OERVSUthWTlsTk4zQllKaDJ3VmJSOWJsUF9lODJaWjJYd0tMNG5NM1RKbmJaOHpXSWZKeHppTVZTMlBkazUyQnFOajRWbnpkbWJzNU5QQUJqUXBmOEE?oc=5",
    "source": "Zprávy Kurzy.cz",
-   "date": "2026-11-25T08:59:11.000Z"
+   "date": "2026-11-25T08:00:00.000Z"
   },
   {
    "bank": "csob",
@@ -142,11 +184,11 @@ window.LIVE_DATA = {
    "date": "2026-11-24T08:58:00.000Z"
   },
   {
-   "bank": "moneta",
-   "title": "MONETA Bank nabízí nový spořicí účet. Klienti mohou získat sazbu 4,5 % ročně",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ3psbnlKR2l1Qk5KN3B0Y2ZfendYTTFPQUNQZGI4NkVyMHlLbEdjbGRnaVFaVVh5VDQtdzNrbkFoN01ITGR2ZGVrb1VhaEpmYkNyaWNoU0FTVmJLTnFyRV9iNUdhLS04bDBUMnNHX3U1RFVxODFJZVQtU0dsLXZJeEZPVFVlSlNKY1lRbEN6cmpfSTNVNHdqRUJGWHJXZTExdzhhbzRDWUtJWVFzYmg0UA?oc=5",
-   "source": "Měšec.cz",
-   "date": "2026-11-23T11:06:13.000Z"
+   "bank": "csob",
+   "title": "Další spořicí účet začíná čtyřkou. Úrok zvedá i ČSOB",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWtRQTJ5YnlVYUstS3laeE9TZlR2cWNxWkdsNWtqUE9WdVlkMlVkWTBWaW9aM0c1TEstSkRiMzRkZUtqWXhHbzVfUmJvQ2tlSHF0YlRTZUtONXpITDB6NUY3UHBJTzF4ZmREcnUta1RTc296N1ZrWTBtQUVOcDYyUURUazVLZVh2aVJPVWgzbzU2YjVnMVE1aA?oc=5",
+   "source": "Penize.cz",
+   "date": "2026-11-23T08:00:00.000Z"
   },
   {
    "bank": "ucb",
@@ -171,16 +213,16 @@ window.LIVE_DATA = {
   },
   {
    "bank": "kb",
-   "title": "Komerční banka testuje hranici 1 000 Kč: Hrozí další pokles, nebo návrat k růstu?",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc0c5RUFxdnZXZHdvUEhJQ2dnQ2g5RkdBazZtaU9CSXB2Ym9OVXBMdFJyMmxPa251OElLT2F4eVNsNVNUTlZsdnBLTE04NHNvdDJadVNvM1BhWHRCZDZQMVZUSUdUbDFpbC1NdmdhbTJOTGdUNnNvdmhsYnA1LTZReS1YUGlnRjQxNjBmbnd2VHRRa2hHcU9RNnprWEt2dlVUWmo0NjJ2WkZ5ZVhnUWRv?oc=5",
-   "source": "Zprávy Kurzy.cz",
+   "title": "Komerční banka zlevňuje malé nákupy akcií a ETF",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOclE1R3Jvd2dLLTB5elo2bDQ4MHk1WE5DdmlmTERaUTA2Z2lrV2RLeldmbEZ2RkZzTEk1X3ZmdE1VMmpqWjdpR2pLM0xIMlIxWDZRWDE2ZHV5ZVFhS1FxSDF1dUpINDYzSzdYWWJDMW4zczZVVlBvaHNIN1l2TUtGS2dSbHdOMXpPemMtWlVkX2xNUWk0YXlSNFpwU3ppVDE4ZkRLN0ln?oc=5",
+   "source": "Penize.cz",
    "date": "2026-11-19T08:00:00.000Z"
   },
   {
    "bank": "kb",
-   "title": "Komerční banka zlevňuje malé nákupy akcií a ETF",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOclE1R3Jvd2dLLTB5elo2bDQ4MHk1WE5DdmlmTERaUTA2Z2lrV2RLeldmbEZ2RkZzTEk1X3ZmdE1VMmpqWjdpR2pLM0xIMlIxWDZRWDE2ZHV5ZVFhS1FxSDF1dUpINDYzSzdYWWJDMW4zczZVVlBvaHNIN1l2TUtGS2dSbHdOMXpPemMtWlVkX2xNUWk0YXlSNFpwU3ppVDE4ZkRLN0ln?oc=5",
-   "source": "Penize.cz",
+   "title": "Komerční banka testuje hranici 1 000 Kč: Hrozí další pokles, nebo návrat k růstu?",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc0c5RUFxdnZXZHdvUEhJQ2dnQ2g5RkdBazZtaU9CSXB2Ym9OVXBMdFJyMmxPa251OElLT2F4eVNsNVNUTlZsdnBLTE04NHNvdDJadVNvM1BhWHRCZDZQMVZUSUdUbDFpbC1NdmdhbTJOTGdUNnNvdmhsYnA1LTZReS1YUGlnRjQxNjBmbnd2VHRRa2hHcU9RNnprWEt2dlVUWmo0NjJ2WkZ5ZVhnUWRv?oc=5",
+   "source": "Zprávy Kurzy.cz",
    "date": "2026-11-19T08:00:00.000Z"
   },
   {
@@ -191,13 +233,6 @@ window.LIVE_DATA = {
    "date": "2026-11-19T08:00:00.000Z"
   },
   {
-   "bank": "cs",
-   "title": "Úspory na penzi zhodnotí nájemní byty. Česká spořitelna cílí na výnos až 9 procent",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRmZCQ0MtUmMwbDkwOXFWSGluVVRmeEtWQ0h2OGE4S3gxdS1OUi1fbjh3bHdBT3ZGNUI2cWVyZUM3T0Q2WkVXUGw1emtKQWpXZk03NjdJMTk1T3hoampfYTFWckh0RDZRUVp5WF9OUl94eHhEd2JsM3pPVTNSWjl5M0lQMm9uYl9VZWxSeXRncFowSjM3cXpId1FEbTlvZTJUaXNacGRrSlFtQklfQUtTRFZ0aFc4MmtSd040TW9HR0xLVXZ4azlPM0pQWQ?oc=5",
-   "source": "E15.cz",
-   "date": "2026-11-18T08:00:00.000Z"
-  },
-  {
    "bank": "csob",
    "title": "Tisíce klientů ČSOB mohou získat KateCoiny a lístky do kina. Stačí požádat virtuální asistentku",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSVhmcVFIbG9DTFRHRHk5dTNhZVhRZWRnV08yZzBKblBYbVd2NzFhOGJfc3hoZlN1bHltUzhNblh2YWZWQjJ6M1cxcWJxMTNkQTl1QUVPdk8zVGQ2S3ZCUm1RdnkxTmIxRFRpSzF3aXotbm9YT0R5azVoaG80bXFyUGFFRW5OYXpXdWNWRThaQkMySjNzZTlkU3Z6QWlTNllUb2J3RGRGcHpsZ0Z6eVFVeFpKZjNLNUJfOGRMVFM4MlEyX094aFlLakE5REJvUl94NTlhOGZ2cDNYMTFv?oc=5",
@@ -206,16 +241,16 @@ window.LIVE_DATA = {
   },
   {
    "bank": "csob",
-   "title": "ČSOB rozdá klientům tisíce dárků. Řekněte Kate kouzelnou větu",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1pBbE1RY2RybWpGc3N5MExMaV9rVXlBMTlndFFqTlBoRk9SSVNHUkkycE5zbEtsbklxRDJNNV85dVR0bFpyeW9YaDNSQVphYXpWOXdTUlBnVHNFNzNweVlsUWg4aWdKa1RZTlU5UmdxWGotbUs0V21VSXVFcmtROEZTcnpicTZ2S3ZsQmNHM3RsaWU5T2pXRklXQQ?oc=5",
-   "source": "Penize.cz",
+   "title": "ČSOB rozdá odměny nejméně za 1 000 Kč a vstupenky do kina. Jak je získat?",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWdCSmNoeWdjaUVRM2NLalM5amZDUFdURVVfdjlsNkZ5ZVlsckl5TW0tTTQ5MmxpYU1pM1hHNnVuRHhsRkZLS0p0NEl3TXZSeFU5M2xBcUVGNE52NWpPNkMzZXRCSWVfVUFRWktQV3dScFhGb0RQNVE3amItVG8xVFM2VTlMZzJQZmYtQlk2Nk95VzhhMU9yeXlzVHltbm9oT1ItbFVodDg?oc=5",
+   "source": "Finance.cz",
    "date": "2026-11-18T08:00:00.000Z"
   },
   {
    "bank": "csob",
-   "title": "ČSOB rozdá odměny nejméně za 1 000 Kč a vstupenky do kina. Jak je získat?",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWdCSmNoeWdjaUVRM2NLalM5amZDUFdURVVfdjlsNkZ5ZVlsckl5TW0tTTQ5MmxpYU1pM1hHNnVuRHhsRkZLS0p0NEl3TXZSeFU5M2xBcUVGNE52NWpPNkMzZXRCSWVfVUFRWktQV3dScFhGb0RQNVE3amItVG8xVFM2VTlMZzJQZmYtQlk2Nk95VzhhMU9yeXlzVHltbm9oT1ItbFVodDg?oc=5",
-   "source": "Finance.cz",
+   "title": "ČSOB rozdá klientům tisíce dárků. Řekněte Kate kouzelnou větu",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1pBbE1RY2RybWpGc3N5MExMaV9rVXlBMTlndFFqTlBoRk9SSVNHUkkycE5zbEtsbklxRDJNNV85dVR0bFpyeW9YaDNSQVphYXpWOXdTUlBnVHNFNzNweVlsUWg4aWdKa1RZTlU5UmdxWGotbUs0V21VSXVFcmtROEZTcnpicTZ2S3ZsQmNHM3RsaWU5T2pXRklXQQ?oc=5",
+   "source": "Penize.cz",
    "date": "2026-11-18T08:00:00.000Z"
   },
   {
@@ -254,17 +289,24 @@ window.LIVE_DATA = {
    "date": "2026-11-16T08:00:00.000Z"
   },
   {
-   "bank": "csob",
-   "title": "ČSOB varuje: Podvodníci mají nový trik, jak vám vysát peníze z účtu",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbXhGQndzV0RETzVvVFhIMHpiSHFRTmxfb0F0SVg0QThvRXd3ekpSWjBXamJIOHNTa3V1d0EwSU8wQmt6cDY3akxNaE8xWW82WW5mU2d3bXc2N0ZjSDZ3dXdVT2haZFVwWHB6MEE4VmVOWmZiSVY2LWx1a2hLek04MzlMZnBTVGNKTkMyNWd0QXdoWW5qT1VNSlZIUWk?oc=5",
-   "source": "Newstream",
-   "date": "2026-11-16T08:00:00.000Z"
-  },
-  {
    "bank": "ucb",
    "title": "Brusel schválil italské bance UniCredit záměr převzít německou Commerzbank",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZlpScnBZaWdKRTlTSEIyQTZRR0IwM2lVUkFnMHlVZ0FQekJ6RzVVQlFjdHp3OHJIT05ON0ZkWW9neTVjcE84NExpbnQ5V18wQ1pGQXVsaG9FOF9sTGNYT0d1NnVUSm9KdWQtWXdaTUdXd1NCQmplbEJ6aEFhZExySnhkYW5jMGN6ZnhuZlNrdFAxYkxrbmlCaGtCLWwxRVYwaGtyamRHbG5renItdkw1S0EwTVVUOXBpc3hvWE4yWjQ4WEZRc0RRYkhNSW8?oc=5",
    "source": "Seznam Zprávy",
+   "date": "2026-11-16T08:00:00.000Z"
+  },
+  {
+   "bank": "ucb",
+   "title": "UniCredit získala zelenou od Evropské unie i Fedu pro převzetí Commerzbank",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZXFhMXQxUmJfelVNOE9ETnZRRmNTM0FjY3JyOThxVW5QVVB3bC0xbGpaeVJ3d0dXZ1hRUjBPNjJlUjg3SXhuWmFKMWxDYWd1RllKd3ZCcDZSSXd4Vjg1djVnSzU2eUw1NlRFWTI5MkNDLXpKT1dYc1ptTW16ZGxJU2JJYmJWNzVSS3JNUjE2Y1NhUHlTc0ZsSQ?oc=5",
+   "source": "Forbes Česko",
+   "date": "2026-11-16T08:00:00.000Z"
+  },
+  {
+   "bank": "ucb",
+   "title": "UniCredit získala souhlas EU s převzetím Commerzbank, bez dodatečných podmínek",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWTlMZnFIQXNkekVGY1VjOE9mWFhMSlpWMC1IZURtNTlYQ0VXNGcxdWk4bDM5R29fcE9IWnFCWXNLTUk0QVp4TlZYbGJZRkVaRE11T01pMm5aT0NfNVlIR2Z6a3dldElqVUtPMmN2a3Qtdm1LLWp2aDQ4RllYaEVVcGQyNV9CdmZCc1RVNjF6TEExY3k0TElEX2I2X3ZMTjZTZWg3NzRmVVYwUHpBclE?oc=5",
+   "source": "Zprávy Kurzy.cz",
    "date": "2026-11-16T08:00:00.000Z"
   },
   {
@@ -273,6 +315,27 @@ window.LIVE_DATA = {
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTmNmRkd3S1pLdVNxS2VPQXN6d2tFNzhHLV92MFN1dTcyMjNDOV9LSElzNmd1VTMxa3VzbmN1bHhGVjlRYVUzUk1GaWt2UWFEQmdMaHZUeTFQX0RuODJlQnpLN0hhUjlLV1g5UzVLWGdEWmN4QWxTQ2U4MWl3ejhvRTBjbDYxRnlnckVWUDBsbjF1ZVg3Nkg0UjBTZVhBQ1ZnSEVyUktMZVNjMi1hbXlJRm5NYVhRbjhZTzRNcVlTcE1HdnoyakQ0?oc=5",
    "source": "Seznam Zprávy",
    "date": "2026-11-15T08:00:00.000Z"
+  },
+  {
+   "bank": "fio",
+   "title": "Část noci nezaplatíte kartou. Pozor hlavně s účtem u Fio",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWW82UC1MRHZRQVhsWXYxazkzY1AtSmNFTGZEWml3eUdmc3IzcG5semhZS3hVUEdMTkEtSXY2STNsU2tuTG5TU2tfMGlSTXVXNmNVdmNHcC1fYkUzcW9KNkxZcnVsQzVlWURqUldCOG5jSFZ0VnZsMDVmLXhFT3huUGo0MlRibkozV3JYbDNBRzJJaHRjakRPSDF2a003UQ?oc=5",
+   "source": "Penize.cz",
+   "date": "2026-11-15T08:00:00.000Z"
+  },
+  {
+   "bank": "fio",
+   "title": "Dobrá zpráva pro Čechy: Fio banka od 16. listopadu dá na Fio kontu úrok 4,02 % bez plateb kartou i výplaty",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV1E1VlNCby1DcjBxbFZNVWppQjVjRURSYm8yamNjTXZaYXlVX0o1MWlUbjF6VEkza2xJTG0yTWI3c250NlZhWDE4MGl3UElQalBMTUlaanI5QUZaNUpFUjlCWnd0cEd4WGk4dXNQZktXTF8wck41UjRfaDRUWXprVmQ2ZDhzdTNhdGU2S2pBaXoxMjMza3lZdFl1N1VzN2VFYUxqNlAxR0NISDZ1ZmxZcXdjZjlkMUczN3VQSTRvLUQ4TWhlMHM4ZmU2S3Jpek93VjJOTURR?oc=5",
+   "source": "Spotrebitelov.cz",
+   "date": "2026-11-15T08:00:00.000Z"
+  },
+  {
+   "bank": "fio",
+   "title": "Fio banka zvýší úroky na spoření až na 4,02 %. Zdraží ale hypotéky",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZHpSVUNkYjFrRUNSbUYzS2RFa3JzWHF5OF9oLW56RzlfVk10cm5wV0I0QlVyNV9aZjNmckFtLWdmd1VETFpjaklDNUk3VGRScU9CNEpMcGRSdE5XQ3BLcXBQT0JyZ254ajRNRjdxamYtZGU0MTViSEZfQjNYZHNLRm5LWDZjcGpOcUJzUGJkM3lJczBxcF9J?oc=5",
+   "source": "Měšec.cz",
+   "date": "2026-11-14T08:00:00.000Z"
   },
   {
    "bank": "kb",
@@ -325,16 +388,16 @@ window.LIVE_DATA = {
   },
   {
    "bank": "rb",
-   "title": "Raiffeisenbank o víkendu znovu vypne mobilní a internetové bankovnictví. Odstávka zasáhne tisíce klientů",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWWJOQzJXQkFtdjM1cWRwb2c2X1prT2UwQlJNbmpyU0Z4bWdmSjh5LVVGNU1mdEIxbWNKX25VRlpxWFBta1lib1ZrRTNpeFZhN1k5c2VOOXpqNnV1aGhNN0V5YVlXaURRTkZZUEpmZndZd2pacTVRWjJYNnNKelhtU3BpdnB3MWdUVmZqcGhKU1F1aE5SU2N0YlFTNVRjYWZXTms2RDVaZkN5OTlkeVhDaHR5Q3ZkYTdaZXZNaWVNWnpzcXQ4VkVrZ0x6RVJ1aWM?oc=5",
-   "source": "iDNES.cz",
+   "title": "Raiffeisenbank znovu vypne bankovnictví na část víkendu",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaEFwclV6M2pyQVlQRlRTMXBsTTJGNkkzMEFiWTRyWk9XUlJueFNjZFdlcVNVbnU4VEJkdlRlTFY5OFN5cW1ScW0tQzBsN09oQ2t0YlpxYXJJN1A0MnFyVUNBZnZqbThueWJaWEhqNERTMGN0Zjc3ZGRDSWczbF80QkVCaFBpUDg1NFB0UUNQZFFGNUxCSE9QVmVfV3A?oc=5",
+   "source": "Penize.cz",
    "date": "2026-11-12T08:00:00.000Z"
   },
   {
    "bank": "rb",
-   "title": "Raiffeisenbank znovu vypne bankovnictví na část víkendu",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaEFwclV6M2pyQVlQRlRTMXBsTTJGNkkzMEFiWTRyWk9XUlJueFNjZFdlcVNVbnU4VEJkdlRlTFY5OFN5cW1ScW0tQzBsN09oQ2t0YlpxYXJJN1A0MnFyVUNBZnZqbThueWJaWEhqNERTMGN0Zjc3ZGRDSWczbF80QkVCaFBpUDg1NFB0UUNQZFFGNUxCSE9QVmVfV3A?oc=5",
-   "source": "Penize.cz",
+   "title": "Raiffeisenbank o víkendu znovu vypne mobilní a internetové bankovnictví. Odstávka zasáhne tisíce klientů",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWWJOQzJXQkFtdjM1cWRwb2c2X1prT2UwQlJNbmpyU0Z4bWdmSjh5LVVGNU1mdEIxbWNKX25VRlpxWFBta1lib1ZrRTNpeFZhN1k5c2VOOXpqNnV1aGhNN0V5YVlXaURRTkZZUEpmZndZd2pacTVRWjJYNnNKelhtU3BpdnB3MWdUVmZqcGhKU1F1aE5SU2N0YlFTNVRjYWZXTms2RDVaZkN5OTlkeVhDaHR5Q3ZkYTdaZXZNaWVNWnpzcXQ4VkVrZ0x6RVJ1aWM?oc=5",
+   "source": "iDNES.cz",
    "date": "2026-11-12T08:00:00.000Z"
   },
   {
@@ -350,13 +413,6 @@ window.LIVE_DATA = {
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaldfNm1VYmY2RVRkeWpjY2lXRDFsWVlmV1F6RjNDdy1CLXpZX2RtTWw1eFEzY3UySUFQWldmdG1JRG45anBnUUM5a2JmV0hVLVkxMzl6c0ttYTVWSjItdl9CWTAyV2UtYkstcFlhclZjMWRBSTM2dnBMY1ZwVWwtZmJsNzMyV0JNcGtvblpPZ3R1Tm1BaUF5Q0lobDFhcmpNSENGQVVwMXJvRHZ3SmIxd1dfYnBmSk5BcWJ1S0p3NkQtcDg?oc=5",
    "source": "Národní divadlo",
    "date": "2026-11-11T08:00:00.000Z"
-  },
-  {
-   "bank": "cs",
-   "title": "Kdo má nejblíž k Effie? Shortlistu vévodí Publicis Groupe, Česká spořitelna a O2",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbjFmWlR2Ql8ySzRuNFdyT0VyNk1WdWN6UnB4UVYwN1V0UDFKOWRia2hiM2RxLVBWN3RfdFhpd24zTTJ6VmsxU1k0cTVqQ3UtYjgxU3EzajRVVmtNQzRFb3d6NG51cEZ0S3ZQQ3B1a1otQ1NodlZmc25JYnhSV1B3a0doNVdlS0xxMUI0d2s1UFB2N0R5U3I3OFYwdG1nMEFEMVM2YlRUeXJlR29XSno2ZW52aGd0UmpOVkpDamNiLXdLNjBJVm9Hbw?oc=5",
-   "source": "www.mam.cz",
-   "date": "2026-11-10T08:00:00.000Z"
   },
   {
    "bank": "cs",
@@ -391,6 +447,13 @@ window.LIVE_DATA = {
    "title": "Raiffeisenbank se přestěhuje. Podívejte se, jak vypadá nový projekt v centru Prahy",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbTNqcUE3emE3NEljXzNtMEJGeHpQVF9YRmRVeFBCcHI3c203dXRyMEJ3VFI5blBNbVc5SFFfeTIwcE9vQ2xQVmcwdTN6clRBTHA0WndoVWFxU3UwallEWC1UMTJUT2hDbGpsVFdwdW15WHcxcXFLTm9FLWRNeWlhQkk4ajBWSERNUDJJZnRVanFMRmVpRC1zdHZwcjZVai1vU05GNmZJM0JkbllsUzdJRnZMemlvV3JLODIzclpB?oc=5",
    "source": "Penize.cz",
+   "date": "2026-11-10T08:00:00.000Z"
+  },
+  {
+   "bank": "rb",
+   "title": "Penta a SUDOP staví Churchill III za 2,9 miliardy. Novou centrálu zde bude mít Raiffeisenbank",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMG9ZX0VBQjVrZUZ1ZkNzTHU4R1l1Z0YzZHJwUUMxMElCcEl6Ui1WZmNFQkVzeGZ5RG1NaXR6eGpPYzNHZjhqWjJjVl9nSUhyVGFEbHFnZEVTaENUUjNZNDF2eXBKYkVUQTR3dFBmWW5JOWFKb2JQV2VNc2NGTWVUZDZKS3pfSEljTlBsNWNSYmhtdWl1SkNULTVaZUJTaXdPZTI2SmlySXdaNHNKRktfWUMxVGg0cV95YndsQTdzMWg1QQ?oc=5",
+   "source": "Zprávy Kurzy.cz",
    "date": "2026-11-10T08:00:00.000Z"
   },
   {
@@ -436,6 +499,20 @@ window.LIVE_DATA = {
    "date": "2026-11-09T08:00:00.000Z"
   },
   {
+   "bank": "ucb",
+   "title": "UniCredit Bank zvýšila zisky o šestinu",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWDlTMFhUZ2dsM1huSW82QkVTVEFBcjlfb0hRSWtseV9mQ29kc0htQjFRODY5UnVWQ29wU21kZV9uMi1kV0dVSDVMbmYxWXZ6WnkwdUdxdzNwUDZraW9CeUZ1aXpmS0JrZ1A4OWJFUGE1REJqN0FmVG90bmVza1pyM1k1X1lSYXMwUHVsdkpNS2s?oc=5",
+   "source": "Novinky",
+   "date": "2026-11-09T08:00:00.000Z"
+  },
+  {
+   "bank": "ucb",
+   "title": "UniCredit Bank v ČR a SR stoupl čistý zisk o 16 procent na deset miliard",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVzZrRUVBVTlrT3NELXFsRHpOdnk4QjNJeHc4SExyTWtVbmRCQWJGR05OcG04T21jNTVpVjM0WnI1QzAzd05UNjVCT0lmMmRBb29IQXF3V0NZY1RGak1MYU1KdDR3QnAzWHZyd3Z2LWxERThGX282a2JQeWNCOWtHdGIwOFhYWVZXMHYxaXczMzFQR2NOcGxOTGd0cWtJc2NsbU9KRVFaX0hIb3RtcG9sVUxmS21vMUlUdXY3aS1DbzhkOXZYdVE4enRn?oc=5",
+   "source": "Seznam Zprávy",
+   "date": "2026-11-09T08:00:00.000Z"
+  },
+  {
    "bank": "rb",
    "title": "Raiffeisenbank se přestěhuje k hlavnímu nádraží. Do novostavby od Penty za tři miliardy",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNazlMZzZxSm5reFRvcFZtMW5nQUlRNE9ldVZaZ0dOdWdfUVhIcE9nTmszZnVwUFNxa1pWTzJiQWNqUF9NeXNvNTVsd3gtQ0VOcDhmOWdkcjYtVC10QW4yc0NJdlI2RGVvZ1BXQmdVTjZlWXdXbHl0Rzh3Ym5FTFdhUW1IeXFRMXBGOThwVnlUM05zT2hvX2F3NU5mNmE3aGM3N0pza01YcFlYRmVWUXd3LVA4N0lUY2g2d0hLNTdxZUZsZGJuVi1MaERXR0FXMVl3OTgtazk5Y0M5YUU?oc=5",
@@ -457,6 +534,13 @@ window.LIVE_DATA = {
    "date": "2026-11-09T08:00:00.000Z"
   },
   {
+   "bank": "rb",
+   "title": "Raiffeisenbank po 20 letech opustí „pražský Manhattan“. Vlastník mrakodrapu už jedná s novými nájemci",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQX1RqSVpvMEFtamNQRThCcWl5UDM0SHRKRDgxNEotSlhfaVN4M0lIZ3BIdGJCcWROZWV1ZTQyVm1YMFRKVDB1QmR0eTk0SHR3N2NkM3FRclhhT0t5d0lCam8yNmE4YkF4ZnhhNXJhN2w5QlRJRHBiQmJNaUZFNklvdnVtbllKTjRwWXRaTFNYc0c1TnZWV3lzR0lSWnZpYTBuMHUyZGFTVEQ4YUNLRVVrTkJDMGxwOVpYb2RDT2xHUnlpVHMzNTBFZXFLRQ?oc=5",
+   "source": "Newstream",
+   "date": "2026-11-09T08:00:00.000Z"
+  },
+  {
    "bank": "moneta",
    "title": "Moneta zvedla úrok u termínovaného vkladu. Na rok nabízí 4,10 %",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdl9XRE9JdGtieFZQM3g4bWNpeExtSF9rdUQ2WjZmalEzSzFHRVNUQ0ExY3owcDgtSm9JMXBWblp4RDZKbi1sQ3dsYWdRWFhwLWpIV2pBZWVvQnI4aFpRdzZPMl9xVGFHZ1F1bXcxX3FMWkppTEJIcks3R1VxbVd0eDJkTlpFcXlGZm9FN05hcGRTaF85ZWVr?oc=5",
@@ -464,46 +548,18 @@ window.LIVE_DATA = {
    "date": "2026-11-09T08:00:00.000Z"
   },
   {
+   "bank": "fio",
+   "title": "Fio banka mění sazebníky. Přidá nové úročení velkých vkladů a zdraží převod akcií",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSVplUm02alZxU0hKaklCSmhuUi1EdUc3TWszV1ZuMWo3U2puQUpKdlVMUGc5dzZ4MGh0S1pBZGxPVDk0VVpOWWVMTktNUWpEQkZlcERuTXFtcjR1YTN3Mkd4b2hJSFR4M0dIUzVPZGdKNDFscHRWanFGVHFhVXN5OGJ0UVNvX2xwODdFbTN1anZWcUFFRktHc3dSVzhlY1VuZ1MzVjZFa2c1d2VJNU1Ib3FvQ3FSOUZyQXBLYTZUMA?oc=5",
+   "source": "Seznam",
+   "date": "2026-11-07T20:44:35.000Z"
+  },
+  {
    "bank": "kb",
    "title": "Komerční banka od listopadu zvyšuje úročení spořicího účtu až na 4,2 % ročně",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNVJoTy1yUlZnem40U1pfV0VMOGNwaXRteVlhdDlhc0ZjaXZBRWxwZEZ4aWxMYlR2S1g4V1loTDZKOVRqYU1vTlllTWZINkVLTHRRN21IU2VZQWtMbEpHclRMX1U3LVM1WkhqcjJNVm1jaFBNSDUwTlJCdU5RbV83M1pwOFdUbXdTcFN2RXRoNVJ6Y0VUSUhGT29OZWM0akJSMXZNeGczQVlDeHYxTFVjZzNkWUdsTS0yMXJUTWZxeHRiZ0owR1BJLTNMZkNIYko2Mnc?oc=5",
    "source": "Metro.cz",
    "date": "2026-11-05T08:00:00.000Z"
-  },
-  {
-   "bank": "rb",
-   "title": "Raiffeisenbank zvýší úrok spoření na 4,50 %. Limit pro nejvyšší sazbu ale sníží na polovinu",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbXVjZFFxS1Rqdl82OTc0a2xna2cyXzByNlkxay1oUDhxOXBGTWZTRmtaSEw4RVhSbFBtTjJiQjR6NWhsYVVJbW9IY01TMTYzMUdUY1ljT2xUV3RTMU01aXp1LUdDdXRLVklkZlF1TlFZTDdja1NSYXVESEFCSjU3cW9JeDUzVjFFYkNuS2treXlqSEk3Y2s0Ul9UNEVDeXIzY2g2RW85MGJxYXBkVHAtRFZGX0kxQ0ZGNUtCcnFsVQ?oc=5",
-   "source": "Měšec.cz",
-   "date": "2026-11-05T08:00:00.000Z"
-  },
-  {
-   "bank": "moneta",
-   "title": "Moneta podruhé zvýšila výhled čistého zisku. Kolik vydělala a co stojí za vyššími úroky hypoték? (video)",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcmU0QzdVRjhCaUxJTHl2VHRCZnhMWWZ3QVUxUHJ3c0VtNHV1ZlZfSFJndXN2MGxIRnRaMm5PSE5HWjFKaC1tX1FsVkVjUHlvUDdfMUs3WTlYQnBvTXdmZUpFeEtfWHMyRHJ0R1d6WkotbWpaOU5TaFZLbmRCazVicGd5QjF4Z2s2ajVVRjNpUHM4bWYwX21oV2JiVVVxd21kWTJ3Wk5zOXNZY3hSYnhXbl9qNDR3VmNYeDlYTGRwN01WMkpf?oc=5",
-   "source": "Zprávy Kurzy.cz",
-   "date": "2026-11-05T08:00:00.000Z"
-  },
-  {
-   "bank": "kb",
-   "title": "Komerční banka zvýšila úročení spořicího účtu až na 4,2 % ročně. Jaké jsou podmínky?",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUlRaOTcxVHBJTFJRaXdPa2VsMTF0NVFOdnlKVGlMaG81bVZ6aElKc1ZvRlN2bjdVeHVBVWNCeEtuZUJYVlVwT0M5MTFmS1p2OHljSHFsY0lnRVluSFNBLVNmMzIzb2hNTk5fYnZrQWd5OWFDakhpdWpiMG42OU5xdXljSjAwVndtcVAwWmZqS2pvLTF3dmVmamZJSEpTSTNfVmJ0ck9oYVE3VzZOMEdCQmstbXU?oc=5",
-   "source": "Finance.cz",
-   "date": "2026-11-03T08:00:00.000Z"
-  },
-  {
-   "bank": "rb",
-   "title": "Raiffeisenbank v Česku klesl čistý zisk",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU0ExRzBtMmt6cVRmYVlfNXZ3VkZITVBuNGlsajlTX0JBQjlESEdBX1JPVlRYLUd2WjdlMk5sQzdUUlpsV2pQOERmMm16NzJaRzVsdkZYeDhmc0dPS0xRZEUxaW9yTHlSam02OFJLUHBXWkZ6ZU5QTTFYYWFUVjhBODB3aDdPbzdrNjBDRkNCWkdMUQ?oc=5",
-   "source": "Novinky",
-   "date": "2026-11-03T08:00:00.000Z"
-  },
-  {
-   "bank": "rb",
-   "title": "Raiffeisenbank za tři čtvrtletí klesl čistý zisk o tři procenta",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTnM1ZWxudWJvc0Z4cnI0WkM0bThXS0RHbVVCbmJMNkwyX3hvRDNhMEdqUnZNYVI5bnF4S1N5WUJuRFdkcEk3ekUyM2pUd1JqQ25CcGk5VjdJS0dsMVJ5a2ZSVlBrcG43TGhUWERFQnd6Z19ESlZ6Wm9zdnNOak8wVUNDZ2pFd2pPZnVfY1RuamxjTzFJSUlncG1DX25KVC1KZWZjN0Z3R25zYzZSeEZISG5HMWpNbl83d2pZUm1n?oc=5",
-   "source": "Seznam Zprávy",
-   "date": "2026-11-03T08:00:00.000Z"
   }
  ],
  "aplikace": {
@@ -511,7 +567,7 @@ window.LIVE_DATA = {
    "name": "ČSOB Smart",
    "seller": "Ceskoslovenska obchodni banka, a.s.",
    "rating": 4.77,
-   "count": 148580,
+   "count": 148627,
    "url": "https://apps.apple.com/cz/app/%C4%8Dsob-smart/id1528483245?uo=4",
    "id": 1528483245,
    "historie": [
@@ -664,6 +720,11 @@ window.LIVE_DATA = {
      "d": "2026-12-03",
      "r": 4.77,
      "n": 148580
+    },
+    {
+     "d": "2026-12-04",
+     "r": 4.77,
+     "n": 148627
     }
    ]
   },
@@ -671,7 +732,7 @@ window.LIVE_DATA = {
    "name": "KB+",
    "seller": "Komercni banka a.s.",
    "rating": 4.42,
-   "count": 57172,
+   "count": 57243,
    "url": "https://apps.apple.com/cz/app/kb/id1585485232?uo=4",
    "id": 1585485232,
    "historie": [
@@ -824,6 +885,11 @@ window.LIVE_DATA = {
      "d": "2026-12-03",
      "r": 4.42,
      "n": 57172
+    },
+    {
+     "d": "2026-12-04",
+     "r": 4.42,
+     "n": 57243
     }
    ]
   },
@@ -831,7 +897,7 @@ window.LIVE_DATA = {
    "name": "Smart Banking",
    "seller": "UniCredit Bank Czech Republic and Slovakia, a.s.",
    "rating": 4.41,
-   "count": 46676,
+   "count": 46686,
    "url": "https://apps.apple.com/cz/app/smart-banking/id468057018?uo=4",
    "id": 468057018,
    "historie": [
@@ -984,6 +1050,11 @@ window.LIVE_DATA = {
      "d": "2026-12-03",
      "r": 4.41,
      "n": 46676
+    },
+    {
+     "d": "2026-12-04",
+     "r": 4.41,
+     "n": 46686
     }
    ]
   },
@@ -991,7 +1062,7 @@ window.LIVE_DATA = {
    "name": "Raiffeisen bankovnictví",
    "seller": "Raiffeisenbank, a.s.",
    "rating": 4.76,
-   "count": 90684,
+   "count": 90698,
    "url": "https://apps.apple.com/cz/app/raiffeisen-bankovnictv%C3%AD/id538751727?uo=4",
    "id": 538751727,
    "historie": [
@@ -1144,6 +1215,11 @@ window.LIVE_DATA = {
      "d": "2026-12-03",
      "r": 4.76,
      "n": 90684
+    },
+    {
+     "d": "2026-12-04",
+     "r": 4.76,
+     "n": 90698
     }
    ]
   },
@@ -1151,7 +1227,7 @@ window.LIVE_DATA = {
    "name": "MONETA Smart Banka",
    "seller": "MONETA Money Bank, a.s",
    "rating": 4.76,
-   "count": 134494,
+   "count": 134551,
    "url": "https://apps.apple.com/cz/app/moneta-smart-banka/id1122443334?uo=4",
    "id": 1122443334,
    "historie": [
@@ -1304,6 +1380,11 @@ window.LIVE_DATA = {
      "d": "2026-12-03",
      "r": 4.76,
      "n": 134494
+    },
+    {
+     "d": "2026-12-04",
+     "r": 4.76,
+     "n": 134551
     }
    ]
   },
@@ -1311,7 +1392,7 @@ window.LIVE_DATA = {
    "name": "Fio Smartbanking CZ",
    "seller": "Fio banka, a.s.",
    "rating": 4.24,
-   "count": 6584,
+   "count": 6588,
    "url": "https://apps.apple.com/cz/app/fio-smartbanking-cz/id1451236597?uo=4",
    "id": 1451236597,
    "historie": [
@@ -1464,6 +1545,11 @@ window.LIVE_DATA = {
      "d": "2026-12-03",
      "r": 4.24,
      "n": 6584
+    },
+    {
+     "d": "2026-12-04",
+     "r": 4.24,
+     "n": 6588
     }
    ]
   },
@@ -1471,7 +1557,7 @@ window.LIVE_DATA = {
    "name": "George Česko",
    "seller": "Ceska sporitelna, a.s.",
    "rating": 4.78,
-   "count": 320416,
+   "count": 320491,
    "url": "https://apps.apple.com/cz/app/george-%C4%8Desko/id1163368801?uo=4",
    "id": 1163368801,
    "historie": [
@@ -1624,6 +1710,11 @@ window.LIVE_DATA = {
      "d": "2026-12-03",
      "r": 4.78,
      "n": 320416
+    },
+    {
+     "d": "2026-12-04",
+     "r": 4.78,
+     "n": 320491
     }
    ]
   }
