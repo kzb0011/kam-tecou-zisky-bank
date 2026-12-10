@@ -1,5 +1,5 @@
 window.LIVE_DATA = {
- "aktualizace": "2026-12-09T18:57:23.765Z",
+ "aktualizace": "2026-12-10T20:52:38.136Z",
  "zpravy": [
   {
    "bank": "cs",
@@ -497,62 +497,6 @@ window.LIVE_DATA = {
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBSYmRqaFJjNDJBNGltSEk5WDNqMDZqNU5iaDFXTWZBeHlIS0M0alBtam0zd1FXQjdkQkVQd2tSc1dWNnBMZHFNQ2Y3LWpENjdwX0c5SHFtVXdFbjB3Z183UHpHTkJCQ2t5VllHR19LNS1tSlVLb0l2cmRlN25HcTZFdEI3OXBHdkpmakIyckh1Y2pOSFRyczVCMkI?oc=5",
    "source": "Penize.cz",
    "date": "2026-11-11T08:00:00.000Z"
-  },
-  {
-   "bank": "cs",
-   "title": "Effie 2026: Nejvíce nominací mají Česká spořitelna a O2, z agentur Publicis",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdEpZV0kxNTd4YUhaX01zaVBNRkJOVzZzMjhmRXU0Sm1rd3NKMDVROXphT1JsdDkwX2gwckZjXzA2dTV0cTd1NmFsTjRDbkF3U2NfbndyXzFkZWpxb2ppb2V3MVB1VDRlcE9mUTg5QU16TURmb0xtc2I5eU1aOEliUXVDZWQ?oc=5",
-   "source": "MediaGuru",
-   "date": "2026-11-10T08:00:00.000Z"
-  },
-  {
-   "bank": "cs",
-   "title": "Kdo má nejblíž k Effie? Shortlistu vévodí Publicis Groupe, Česká spořitelna a O2",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbjFmWlR2Ql8ySzRuNFdyT0VyNk1WdWN6UnB4UVYwN1V0UDFKOWRia2hiM2RxLVBWN3RfdFhpd24zTTJ6VmsxU1k0cTVqQ3UtYjgxU3EzajRVVmtNQzRFb3d6NG51cEZ0S3ZQQ3B1a1otQ1NodlZmc25JYnhSV1B3a0doNVdlS0xxMUI0d2s1UFB2N0R5U3I3OFYwdG1nMEFEMVM2YlRUeXJlR29XSno2ZW52aGd0UmpOVkpDamNiLXdLNjBJVm9Hbw?oc=5",
-   "source": "www.mam.cz",
-   "date": "2026-11-10T08:00:00.000Z"
-  },
-  {
-   "bank": "cs",
-   "title": "Shortlist Effie 2026: nejvíc nominací má Publicis, ze zadavatelů Česká spořitelna a O2",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcy1pazhCclJ4VnNtM3dDNDA4bTFuaS1MXzJPQnpzTlJyRDNhQUpmZXl6YzNiZGR3dzYtV1dHdUgzUERTcUZnRlFnXzFRWnJHNFdES0twaEt5NVYtWFljNVJNS0dPdk1qUFZtNG9idjZuWW5HcS1oV3FubXFMV1NveHh3UTBUR0hXSTk3YkNjOEI2eWZySEJvSWRxbjJzS2NzWDBFR3lLbmQyZjQ?oc=5",
-   "source": "Médiář",
-   "date": "2026-11-10T08:00:00.000Z"
-  },
-  {
-   "bank": "csob",
-   "title": "Průzkum ČSOB: České firmy jsou odolné, rostoucí investice naznačují optimismus",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUEllajJicEI1ellXN1ItX1prR1hPM2J1WldRdWdqTThwRGY4Z21oMWRzYlUwZjN4R1lpRW5pZGNzY19RRUxYWU43VlVSYmRIUTF4QXZ1M25rcnVCbGRMVnNlYURMdmNvelVEdVdsYmNfR0NWWDgyTlcySHF5UGd2VXhXYVRoNUZyWUxGaWxnXzdZRE9iUzEwRk4zVF8zUEVHbHN5ZkppazNGUXhv?oc=5",
-   "source": "Zprávy Kurzy.cz",
-   "date": "2026-11-10T08:00:00.000Z"
-  },
-  {
-   "bank": "rb",
-   "title": "Velké stěhování. Raiffeisenbank vymění nejvyšší kancelářskou budovu Česka za novostavbu v centru Prahy",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNU1VLeWlYWVlvSHg2VWRaZjZaUWxfQ1lycHh4TmV5V1BSQWkweVJnY1plTm01UHM0MFhpU0tBeXlXMGdiRGd0T1h3bjk3d1ZTLVRMYzQ3blhpM2JfNDBhYTZiZGxBUkwtZzJ1MnpSVkh5SlZnOWdpNmVkOURBVVloRk5NanpWWi1OLThkXy1OdlB0cWJxWmFpTjRhSTRDT3p0MW4yZWtvTFYxYnZ6QlpIZmZ3TTNmZ29uQ25xS1hKRk1YdzA4blQtS3YtaGxfbzg?oc=5",
-   "source": "Hospodářské noviny",
-   "date": "2026-11-10T08:00:00.000Z"
-  },
-  {
-   "bank": "rb",
-   "title": "Raiffeisenbank se přestěhuje. Podívejte se, jak vypadá nový projekt v centru Prahy",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbTNqcUE3emE3NEljXzNtMEJGeHpQVF9YRmRVeFBCcHI3c203dXRyMEJ3VFI5blBNbVc5SFFfeTIwcE9vQ2xQVmcwdTN6clRBTHA0WndoVWFxU3UwallEWC1UMTJUT2hDbGpsVFdwdW15WHcxcXFLTm9FLWRNeWlhQkk4ajBWSERNUDJJZnRVanFMRmVpRC1zdHZwcjZVai1vU05GNmZJM0JkbllsUzdJRnZMemlvV3JLODIzclpB?oc=5",
-   "source": "Penize.cz",
-   "date": "2026-11-10T08:00:00.000Z"
-  },
-  {
-   "bank": "rb",
-   "title": "Penta a SUDOP staví Churchill III za 2,9 miliardy. Novou centrálu zde bude mít Raiffeisenbank",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMG9ZX0VBQjVrZUZ1ZkNzTHU4R1l1Z0YzZHJwUUMxMElCcEl6Ui1WZmNFQkVzeGZ5RG1NaXR6eGpPYzNHZjhqWjJjVl9nSUhyVGFEbHFnZEVTaENUUjNZNDF2eXBKYkVUQTR3dFBmWW5JOWFKb2JQV2VNc2NGTWVUZDZKS3pfSEljTlBsNWNSYmhtdWl1SkNULTVaZUJTaXdPZTI2SmlySXdaNHNKRktfWUMxVGg0cV95YndsQTdzMWg1QQ?oc=5",
-   "source": "Zprávy Kurzy.cz",
-   "date": "2026-11-10T08:00:00.000Z"
-  },
-  {
-   "bank": "moneta",
-   "title": "Pražská burza posílila, pomohlo jí hlavně zdražení akcií Erste, Monety a CSG",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdXVtQ0lBWHZmTFkyM1N1TEg5V1V4U1Q0b2V0am5jeGJkT2xrc1hVZUc5eW1JemIwZXJNMXVVbmxZdHU2ai1RNFBTYVpJWjR2V2lFUUtpQlZYaFVMcUkybU9jZFhDYkpXLWdKcXhGWXFrd2lVRERFS2lDanhuT2pkU1YyU2lpVmxUZTA5cng5MURnODh1ZHZzWFlVeVlLdkZUaTU4ZGJVSDBJTFdlS0ZOY1lPbmJjakE?oc=5",
-   "source": "České noviny",
-   "date": "2026-11-10T08:00:00.000Z"
   }
  ],
  "aplikace": {
@@ -560,7 +504,7 @@ window.LIVE_DATA = {
    "name": "ČSOB Smart",
    "seller": "Ceskoslovenska obchodni banka, a.s.",
    "rating": 4.77,
-   "count": 148927,
+   "count": 148985,
    "url": "https://apps.apple.com/cz/app/%C4%8Dsob-smart/id1528483245?uo=4",
    "id": 1528483245,
    "historie": [
@@ -743,6 +687,11 @@ window.LIVE_DATA = {
      "d": "2026-12-09",
      "r": 4.77,
      "n": 148927
+    },
+    {
+     "d": "2026-12-10",
+     "r": 4.77,
+     "n": 148985
     }
    ]
   },
@@ -750,7 +699,7 @@ window.LIVE_DATA = {
    "name": "KB+",
    "seller": "Komercni banka a.s.",
    "rating": 4.42,
-   "count": 57578,
+   "count": 57630,
    "url": "https://apps.apple.com/cz/app/kb/id1585485232?uo=4",
    "id": 1585485232,
    "historie": [
@@ -933,6 +882,11 @@ window.LIVE_DATA = {
      "d": "2026-12-09",
      "r": 4.42,
      "n": 57578
+    },
+    {
+     "d": "2026-12-10",
+     "r": 4.42,
+     "n": 57630
     }
    ]
   },
@@ -940,7 +894,7 @@ window.LIVE_DATA = {
    "name": "Smart Banking",
    "seller": "UniCredit Bank Czech Republic and Slovakia, a.s.",
    "rating": 4.41,
-   "count": 46736,
+   "count": 46740,
    "url": "https://apps.apple.com/cz/app/smart-banking/id468057018?uo=4",
    "id": 468057018,
    "historie": [
@@ -1123,6 +1077,11 @@ window.LIVE_DATA = {
      "d": "2026-12-09",
      "r": 4.41,
      "n": 46736
+    },
+    {
+     "d": "2026-12-10",
+     "r": 4.41,
+     "n": 46740
     }
    ]
   },
@@ -1130,7 +1089,7 @@ window.LIVE_DATA = {
    "name": "Raiffeisen bankovnictví",
    "seller": "Raiffeisenbank, a.s.",
    "rating": 4.76,
-   "count": 90769,
+   "count": 90795,
    "url": "https://apps.apple.com/cz/app/raiffeisen-bankovnictv%C3%AD/id538751727?uo=4",
    "id": 538751727,
    "historie": [
@@ -1313,6 +1272,11 @@ window.LIVE_DATA = {
      "d": "2026-12-09",
      "r": 4.76,
      "n": 90769
+    },
+    {
+     "d": "2026-12-10",
+     "r": 4.76,
+     "n": 90795
     }
    ]
   },
@@ -1320,7 +1284,7 @@ window.LIVE_DATA = {
    "name": "MONETA Smart Banka",
    "seller": "MONETA Money Bank, a.s",
    "rating": 4.76,
-   "count": 134782,
+   "count": 134814,
    "url": "https://apps.apple.com/cz/app/moneta-smart-banka/id1122443334?uo=4",
    "id": 1122443334,
    "historie": [
@@ -1503,6 +1467,11 @@ window.LIVE_DATA = {
      "d": "2026-12-09",
      "r": 4.76,
      "n": 134782
+    },
+    {
+     "d": "2026-12-10",
+     "r": 4.76,
+     "n": 134814
     }
    ]
   },
@@ -1510,7 +1479,7 @@ window.LIVE_DATA = {
    "name": "Fio Smartbanking CZ",
    "seller": "Fio banka, a.s.",
    "rating": 4.24,
-   "count": 6602,
+   "count": 6605,
    "url": "https://apps.apple.com/cz/app/fio-smartbanking-cz/id1451236597?uo=4",
    "id": 1451236597,
    "historie": [
@@ -1693,6 +1662,11 @@ window.LIVE_DATA = {
      "d": "2026-12-09",
      "r": 4.24,
      "n": 6602
+    },
+    {
+     "d": "2026-12-10",
+     "r": 4.24,
+     "n": 6605
     }
    ]
   },
@@ -1700,7 +1674,7 @@ window.LIVE_DATA = {
    "name": "George Česko",
    "seller": "Ceska sporitelna, a.s.",
    "rating": 4.78,
-   "count": 320831,
+   "count": 320892,
    "url": "https://apps.apple.com/cz/app/george-%C4%8Desko/id1163368801?uo=4",
    "id": 1163368801,
    "historie": [
@@ -1883,6 +1857,11 @@ window.LIVE_DATA = {
      "d": "2026-12-09",
      "r": 4.78,
      "n": 320831
+    },
+    {
+     "d": "2026-12-10",
+     "r": 4.78,
+     "n": 320892
     }
    ]
   }
@@ -1892,10 +1871,10 @@ window.LIVE_DATA = {
   "rate": 4
  },
  "stav": {
-  "zpravy": "7/7",
+  "zpravy": "0/7",
   "aplikace": "7/7",
   "repo": true,
-  "hot": "7/7",
+  "hot": "0/7",
   "vedeni": "7/7"
  },
  "hot": [],
