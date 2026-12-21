@@ -1,5 +1,5 @@
 window.LIVE_DATA = {
- "aktualizace": "2026-12-20T10:49:34.894Z",
+ "aktualizace": "2026-12-21T12:58:08.624Z",
  "zpravy": [
   {
    "bank": "rb",
@@ -490,7 +490,7 @@ window.LIVE_DATA = {
    "name": "ČSOB Smart",
    "seller": "Ceskoslovenska obchodni banka, a.s.",
    "rating": 4.77,
-   "count": 149690,
+   "count": 149725,
    "url": "https://apps.apple.com/cz/app/%C4%8Dsob-smart/id1528483245?uo=4",
    "id": 1528483245,
    "historie": [
@@ -723,6 +723,11 @@ window.LIVE_DATA = {
      "d": "2026-12-20",
      "r": 4.77,
      "n": 149690
+    },
+    {
+     "d": "2026-12-21",
+     "r": 4.77,
+     "n": 149725
     }
    ]
   },
@@ -730,7 +735,7 @@ window.LIVE_DATA = {
    "name": "KB+",
    "seller": "Komercni banka a.s.",
    "rating": 4.43,
-   "count": 58319,
+   "count": 58352,
    "url": "https://apps.apple.com/cz/app/kb/id1585485232?uo=4",
    "id": 1585485232,
    "historie": [
@@ -963,6 +968,11 @@ window.LIVE_DATA = {
      "d": "2026-12-20",
      "r": 4.43,
      "n": 58319
+    },
+    {
+     "d": "2026-12-21",
+     "r": 4.43,
+     "n": 58352
     }
    ]
   },
@@ -970,7 +980,7 @@ window.LIVE_DATA = {
    "name": "Smart Banking",
    "seller": "UniCredit Bank Czech Republic and Slovakia, a.s.",
    "rating": 4.41,
-   "count": 46870,
+   "count": 46885,
    "url": "https://apps.apple.com/cz/app/smart-banking/id468057018?uo=4",
    "id": 468057018,
    "historie": [
@@ -1203,6 +1213,11 @@ window.LIVE_DATA = {
      "d": "2026-12-20",
      "r": 4.41,
      "n": 46870
+    },
+    {
+     "d": "2026-12-21",
+     "r": 4.41,
+     "n": 46885
     }
    ]
   },
@@ -1210,7 +1225,7 @@ window.LIVE_DATA = {
    "name": "Raiffeisen bankovnictví",
    "seller": "Raiffeisenbank, a.s.",
    "rating": 4.76,
-   "count": 90956,
+   "count": 90961,
    "url": "https://apps.apple.com/cz/app/raiffeisen-bankovnictv%C3%AD/id538751727?uo=4",
    "id": 538751727,
    "historie": [
@@ -1443,6 +1458,11 @@ window.LIVE_DATA = {
      "d": "2026-12-20",
      "r": 4.76,
      "n": 90956
+    },
+    {
+     "d": "2026-12-21",
+     "r": 4.76,
+     "n": 90961
     }
    ]
   },
@@ -1450,7 +1470,7 @@ window.LIVE_DATA = {
    "name": "MONETA Smart Banka",
    "seller": "MONETA Money Bank, a.s",
    "rating": 4.76,
-   "count": 135303,
+   "count": 135330,
    "url": "https://apps.apple.com/cz/app/moneta-smart-banka/id1122443334?uo=4",
    "id": 1122443334,
    "historie": [
@@ -1683,6 +1703,11 @@ window.LIVE_DATA = {
      "d": "2026-12-20",
      "r": 4.76,
      "n": 135303
+    },
+    {
+     "d": "2026-12-21",
+     "r": 4.76,
+     "n": 135330
     }
    ]
   },
@@ -1690,7 +1715,7 @@ window.LIVE_DATA = {
    "name": "Fio Smartbanking CZ",
    "seller": "Fio banka, a.s.",
    "rating": 4.24,
-   "count": 6640,
+   "count": 6641,
    "url": "https://apps.apple.com/cz/app/fio-smartbanking-cz/id1451236597?uo=4",
    "id": 1451236597,
    "historie": [
@@ -1923,6 +1948,11 @@ window.LIVE_DATA = {
      "d": "2026-12-20",
      "r": 4.24,
      "n": 6640
+    },
+    {
+     "d": "2026-12-21",
+     "r": 4.24,
+     "n": 6641
     }
    ]
   },
@@ -1930,7 +1960,7 @@ window.LIVE_DATA = {
    "name": "George Česko",
    "seller": "Ceska sporitelna, a.s.",
    "rating": 4.78,
-   "count": 321466,
+   "count": 321505,
    "url": "https://apps.apple.com/cz/app/george-%C4%8Desko/id1163368801?uo=4",
    "id": 1163368801,
    "historie": [
@@ -2163,6 +2193,11 @@ window.LIVE_DATA = {
      "d": "2026-12-20",
      "r": 4.78,
      "n": 321466
+    },
+    {
+     "d": "2026-12-21",
+     "r": 4.78,
+     "n": 321505
     }
    ]
   }
@@ -2172,10 +2207,10 @@ window.LIVE_DATA = {
   "rate": 4
  },
  "stav": {
-  "zpravy": "7/7",
+  "zpravy": "0/7",
   "aplikace": "7/7",
   "repo": true,
-  "hot": "7/7",
+  "hot": "0/7",
   "vedeni": "7/7"
  },
  "hot": [
